@@ -1,0 +1,137 @@
+{
+  "wheat_yellow_rust": {
+    "mode": "demo",
+    "crop": "Wheat",
+    "city": "Multan",
+    "disease_key": "wheat_rust",
+    "disease_name": "Wheat Rust",
+    "confidence": 92,
+    "severity": "Moderate",
+    "visible_symptoms": [
+      "Yellow to orange-brown powdery pustules on leaves",
+      "Pustules may form stripes along the leaf veins"
+    ],
+    "is_healthy": false,
+    "needs_clearer_photo": false,
+    "api_failed": false,
+    "error_message": "",
+    "rain_tomorrow": false,
+    "rain_probability": 15,
+    "rain_mm": 0.0,
+    "weather_unavailable": false,
+    "spray_advice_en": "No significant rain expected tomorrow. If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Kal kisi khaas barish ki umeed nahi. Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "steps_en": [
+      "Scout nearby fields today and note how many leaves show pustules.",
+      "Remove volunteer wheat plants and weeds around the field edges.",
+      "If infection is spreading, ask an agriculture officer whether a registered wheat-rust fungicide is appropriate.",
+      "Plan to grow a rust-resistant variety next season."
+    ],
+    "steps_ur": [
+      "Aaj aas paas ke khet dekhein aur note karein ke kitne patton par daane (pustules) hain.",
+      "Khet ke kinaron se khud-ro gandum ke paudhe aur jari booti nikaal dein.",
+      "Agar bimari phail rahi ho to agriculture officer se gandum ki kungi ke liye munasib registered fungicide ka mashwara lein.",
+      "Agle season mein kungi-mazahim (resistant) qism lagane ka mansooba banayein."
+    ],
+    "cost_range_pkr": "Estimated PKR 2,000-5,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "vision_provider": "Demo data (0 API calls)",
+    "treatment_provider": "Local treatment_cards.json",
+    "failover_log": [
+      "Demo Mode: loaded from data/demo_cases.json, no live API calls made."
+    ],
+    "summary_text_en": "Wheat in Multan: Wheat Rust detected (92% confidence, Moderate). No significant rain expected tomorrow. Follow the product label and confirm with a local agriculture officer.",
+    "summary_text_ur": "Multan mein gandum: Gandum ki Kungi (Rust) mili (92% yaqeen, Moderate). Kal kisi khaas barish ki umeed nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "weather_called": true
+  },
+  "tomato_early_blight": {
+    "mode": "demo",
+    "crop": "Tomato",
+    "city": "Faisalabad",
+    "disease_key": "tomato_early_blight",
+    "disease_name": "Tomato Early Blight",
+    "confidence": 88,
+    "severity": "Moderate",
+    "visible_symptoms": [
+      "Brown spots with ring-like (target) patterns on lower leaves",
+      "Yellowing around the spots"
+    ],
+    "is_healthy": false,
+    "needs_clearer_photo": false,
+    "api_failed": false,
+    "error_message": "",
+    "rain_tomorrow": true,
+    "rain_probability": 70,
+    "rain_mm": 4.5,
+    "weather_unavailable": false,
+    "spray_advice_en": "Rain is likely tomorrow, so delay spraying until the leaves are dry and rain has passed. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Kal barish ka imkan hai, is liye spray ko mulatvi karein jab tak patte sookh na jayein aur barish guzar na jaye. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "steps_en": [
+      "Remove and destroy the lowest infected leaves.",
+      "Water at the base of plants and avoid wetting the leaves.",
+      "Mulch the soil and stake plants to keep leaves off the ground.",
+      "If spots keep spreading, ask an agriculture officer whether a registered early-blight fungicide is appropriate."
+    ],
+    "steps_ur": [
+      "Sab se neechay ke bimar patte tor kar tabah kar dein.",
+      "Paudhe ki jar mein pani dein aur patton ko geela karne se bachein.",
+      "Zameen par mulch karein aur paudhon ko sahara dein taake patte zameen se door rahein.",
+      "Agar dhabbe phailte rahein to agriculture officer se early blight ke liye munasib registered fungicide ka mashwara lein."
+    ],
+    "cost_range_pkr": "Estimated PKR 2,500-6,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "vision_provider": "Demo data (0 API calls)",
+    "treatment_provider": "Local treatment_cards.json",
+    "failover_log": [
+      "Demo Mode: loaded from data/demo_cases.json, no live API calls made."
+    ],
+    "summary_text_en": "Tomato in Faisalabad: Tomato Early Blight detected (88% confidence, Moderate). Rain is likely tomorrow, so delay spraying. Follow the product label and confirm with a local agriculture officer.",
+    "summary_text_ur": "Faisalabad mein tamatar: Tamatar ka Early Blight mila (88% yaqeen, Moderate). Kal barish ka imkan hai, is liye spray mulatvi karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "weather_called": true
+  },
+  "healthy_leaf": {
+    "mode": "demo",
+    "crop": "Wheat",
+    "city": "Lahore",
+    "disease_key": "wheat_healthy",
+    "disease_name": "Healthy Wheat Leaf",
+    "confidence": 95,
+    "severity": "None",
+    "visible_symptoms": [
+      "No visible disease symptoms"
+    ],
+    "is_healthy": true,
+    "needs_clearer_photo": false,
+    "api_failed": false,
+    "error_message": "",
+    "rain_tomorrow": false,
+    "rain_probability": null,
+    "rain_mm": null,
+    "weather_unavailable": false,
+    "spray_advice_en": "No spray recommended.",
+    "spray_advice_ur": "Spray ki zaroorat nahi.",
+    "steps_en": [
+      "Keep scouting the field every few days.",
+      "Irrigate and fertilize as recommended for your area and growth stage.",
+      "Keep weeds under control to protect crop health."
+    ],
+    "steps_ur": [
+      "Har chand din baad khet ka muaina karte rahein.",
+      "Apne ilaqe aur fasal ke marhale ke mutabiq pani aur khaad dein.",
+      "Jari booti par qaboo rakhein taake fasal sehatmand rahe."
+    ],
+    "cost_range_pkr": "PKR 0 (no spray needed)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "vision_provider": "Demo data (0 API calls)",
+    "treatment_provider": "Local treatment_cards.json",
+    "failover_log": [
+      "Demo Mode: loaded from data/demo_cases.json, no live API calls made."
+    ],
+    "summary_text_en": "Wheat in Lahore: Healthy leaf (95% confidence). No spray recommended. Follow the product label and confirm with a local agriculture officer.",
+    "summary_text_ur": "Lahore mein gandum: Patta sehatmand hai (95% yaqeen). Spray ki zaroorat nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "weather_called": false
+  }
+}

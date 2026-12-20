@@ -1,0 +1,377 @@
+{
+  "wheat_rust": {
+    "disease_name_en": "Wheat Rust",
+    "disease_name_ur": "Gandum ki Kungi (Rust)",
+    "symptoms_en": [
+      "Yellow to orange-brown powdery pustules on leaves",
+      "Pustules may form stripes along the leaf veins"
+    ],
+    "severity_default": "Moderate",
+    "steps_en": [
+      "Scout nearby fields today and note how many leaves show pustules.",
+      "Remove volunteer wheat plants and weeds around the field edges.",
+      "If infection is spreading, ask an agriculture officer whether a registered wheat-rust fungicide is appropriate.",
+      "Plan to grow a rust-resistant variety next season."
+    ],
+    "steps_ur": [
+      "Aaj aas paas ke khet dekhein aur note karein ke kitne patton par daane (pustules) hain.",
+      "Khet ke kinaron se khud-ro gandum ke paudhe aur jari booti nikaal dein.",
+      "Agar bimari phail rahi ho to agriculture officer se gandum ki kungi ke liye munasib registered fungicide ka mashwara lein.",
+      "Agle season mein kungi-mazahim (resistant) qism lagane ka mansooba banayein."
+    ],
+    "spray_advice_en": "If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,000-5,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Peelay ya narangi-bhooray danay",
+      "Zang jaisay dhabbe ya dhariyan"
+    ],
+    "prevention_en": [
+      "Monitor fields regularly, especially during disease-prone weather.",
+      "Ask about locally suitable resistant varieties before the next crop."
+    ],
+    "prevention_ur": [
+      "Khas tor par bimari ke mausam mein khet ka baqaida jaiza lein.",
+      "Agli fasal se pehle maqami tor par munasib resistant qisam poochein."
+    ],
+    "source_url": "https://extension.psu.edu/scouting-small-grains-diseases-for-improved-fungicide-decision-making",
+    "spray_eligible": true
+  },
+  "wheat_septoria": {
+    "disease_name_en": "Septoria Leaf Blotch",
+    "disease_name_ur": "Septoria Patta Dhabba",
+    "symptoms_en": [
+      "Irregular tan to brown blotches on leaves",
+      "Tiny dark dots may appear inside the blotches"
+    ],
+    "severity_default": "Moderate",
+    "steps_en": [
+      "Avoid dense sowing and keep good air flow between plants.",
+      "Remove or bury infected crop residue after harvest.",
+      "Rotate with a non-cereal crop in the next season.",
+      "If the upper leaves are affected, ask an officer about a suitable registered fungicide."
+    ],
+    "steps_ur": [
+      "Ghani kasht se parhez karein aur paudhon ke darmiyan hawa ka guzar rakhein.",
+      "Katai ke baad bimar fasal ki baqiyat nikaal dein ya zameen mein daba dein.",
+      "Agle season mein ghair-anaaj (non-cereal) fasal ke saath crop rotation karein.",
+      "Agar upar ke patte mutasir hon to officer se munasib registered fungicide ke bare mein poochein."
+    ],
+    "spray_advice_en": "If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,000-5,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Patton par dhabbe",
+      "Chotay siyah nishan nazar aa saktay hain"
+    ],
+    "prevention_en": [
+      "Monitor fields regularly, especially during disease-prone weather.",
+      "Ask about locally suitable resistant varieties before the next crop."
+    ],
+    "prevention_ur": [
+      "Khas tor par bimari ke mausam mein khet ka baqaida jaiza lein.",
+      "Agli fasal se pehle maqami tor par munasib resistant qisam poochein."
+    ],
+    "source_url": "https://extension.psu.edu/scouting-small-grains-diseases-for-improved-fungicide-decision-making",
+    "spray_eligible": true
+  },
+  "wheat_barley_yellow_dwarf": {
+    "disease_name_en": "Barley Yellow Dwarf Virus",
+    "disease_name_ur": "Barley Yellow Dwarf Virus (Zard Baunapan)",
+    "symptoms_en": [
+      "Yellowing or reddish tint starting at leaf tips",
+      "Stunted plants in patches"
+    ],
+    "severity_default": "Moderate",
+    "steps_en": [
+      "This is a virus spread by aphids, so a fungicide will not cure it.",
+      "Check for aphids on leaves and control them as advised by a local officer.",
+      "Remove weeds and volunteer cereals that host aphids.",
+      "Use tolerant varieties and recommended sowing dates in the next season."
+    ],
+    "steps_ur": [
+      "Yeh virus hai jo aphids (tela) se phailta hai, is liye fungicide se theek nahi hota.",
+      "Patton par aphids dekhein aur mukami officer ke mashware ke mutabiq un par qaboo payein.",
+      "Jari booti aur khud-ro anaaj ke paudhe nikaal dein jo aphids ko panah dete hain.",
+      "Agle season mein bardasht karne wali (tolerant) qism aur sifarish kardah tarikh par kasht karein."
+    ],
+    "spray_advice_en": "Do not spray until the condition is confirmed and a local agriculture officer advises treatment. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Masla confirm hone aur agriculture officer ke mashwaray tak spray na karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 1,500-4,000 per acre for aphid control (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Patton ka peela ya surkh hona",
+      "Paudon ki kam nashonuma"
+    ],
+    "prevention_en": [
+      "Monitor fields regularly, especially during disease-prone weather.",
+      "Ask about locally suitable resistant varieties before the next crop."
+    ],
+    "prevention_ur": [
+      "Khas tor par bimari ke mausam mein khet ka baqaida jaiza lein.",
+      "Agli fasal se pehle maqami tor par munasib resistant qisam poochein."
+    ],
+    "source_url": "https://extension.psu.edu/why-is-my-wheat-yellow",
+    "spray_eligible": false
+  },
+  "wheat_powdery_mildew": {
+    "disease_name_en": "Wheat Powdery Mildew",
+    "disease_name_ur": "Gandum ka Powdery Mildew (Safaid Phaphoondi)",
+    "symptoms_en": [
+      "White powdery patches on leaves and stems",
+      "Patches may turn grey-brown as the disease ages"
+    ],
+    "severity_default": "Mild",
+    "steps_en": [
+      "Avoid excess nitrogen fertilizer, which makes the crop more susceptible.",
+      "Keep plant spacing open so leaves dry quickly.",
+      "Remove heavily infected plants and weeds nearby.",
+      "If spreading to upper leaves, ask an officer about a suitable registered fungicide."
+    ],
+    "steps_ur": [
+      "Zyada nitrogen khaad se parhez karein, is se fasal bimari ke liye nazuk ho jati hai.",
+      "Paudhon ke darmiyan faasla rakhein taake patte jaldi sookh jayein.",
+      "Bohat mutasir paudhe aur aas paas ki jari booti nikaal dein.",
+      "Agar bimari upar ke patton tak pohnch rahi ho to officer se munasib registered fungicide ke bare mein poochein."
+    ],
+    "spray_advice_en": "If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,000-5,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Patton par safed powder jaisi teh"
+    ],
+    "prevention_en": [
+      "Monitor fields regularly, especially during disease-prone weather.",
+      "Ask about locally suitable resistant varieties before the next crop."
+    ],
+    "prevention_ur": [
+      "Khas tor par bimari ke mausam mein khet ka baqaida jaiza lein.",
+      "Agli fasal se pehle maqami tor par munasib resistant qisam poochein."
+    ],
+    "source_url": "https://extension.psu.edu/scouting-small-grains-diseases-for-improved-fungicide-decision-making",
+    "spray_eligible": true
+  },
+  "wheat_healthy": {
+    "disease_name_en": "Healthy Wheat Leaf",
+    "disease_name_ur": "Sehatmand Gandum ka Patta",
+    "symptoms_en": [
+      "No visible disease symptoms"
+    ],
+    "severity_default": "None",
+    "steps_en": [
+      "Keep scouting the field every few days.",
+      "Irrigate and fertilize as recommended for your area and growth stage.",
+      "Keep weeds under control to protect crop health."
+    ],
+    "steps_ur": [
+      "Har chand din baad khet ka muaina karte rahein.",
+      "Apne ilaqe aur fasal ke marhale ke mutabiq pani aur khaad dein.",
+      "Jari booti par qaboo rakhein taake fasal sehatmand rahe."
+    ],
+    "spray_advice_en": "No spray recommended.",
+    "spray_advice_ur": "Spray ki zaroorat nahi.",
+    "cost_range_pkr": "PKR 0 (no spray needed)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [],
+    "prevention_en": [
+      "Monitor fields regularly, especially during disease-prone weather.",
+      "Ask about locally suitable resistant varieties before the next crop."
+    ],
+    "prevention_ur": [
+      "Khas tor par bimari ke mausam mein khet ka baqaida jaiza lein.",
+      "Agli fasal se pehle maqami tor par munasib resistant qisam poochein."
+    ],
+    "source_url": "https://extension.psu.edu/scouting-small-grains-diseases-for-improved-fungicide-decision-making",
+    "spray_eligible": false
+  },
+  "tomato_early_blight": {
+    "disease_name_en": "Tomato Early Blight",
+    "disease_name_ur": "Tamatar ka Early Blight",
+    "symptoms_en": [
+      "Brown spots with ring-like (target) patterns on lower leaves",
+      "Yellowing around the spots"
+    ],
+    "severity_default": "Moderate",
+    "steps_en": [
+      "Remove and destroy the lowest infected leaves.",
+      "Water at the base of plants and avoid wetting the leaves.",
+      "Mulch the soil and stake plants to keep leaves off the ground.",
+      "If spots keep spreading, ask an agriculture officer whether a registered early-blight fungicide is appropriate."
+    ],
+    "steps_ur": [
+      "Sab se neechay ke bimar patte tor kar tabah kar dein.",
+      "Paudhe ki jar mein pani dein aur patton ko geela karne se bachein.",
+      "Zameen par mulch karein aur paudhon ko sahara dein taake patte zameen se door rahein.",
+      "Agar dhabbe phailte rahein to agriculture officer se early blight ke liye munasib registered fungicide ka mashwara lein."
+    ],
+    "spray_advice_en": "If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,500-6,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Gol bhooray dhabbe aur halqay",
+      "Dhabbay ke gird peelapan"
+    ],
+    "prevention_en": [
+      "Keep foliage dry where practical by watering at the base.",
+      "Use healthy transplants and rotate with non-host crops."
+    ],
+    "prevention_ur": [
+      "Mumkin ho to jar ke paas pani dein aur patte khushk rakhein.",
+      "Sehatmand pauday lagayein aur doosri munasib faslon se rotation karein."
+    ],
+    "source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+    "spray_eligible": true
+  },
+  "tomato_bacterial_spot": {
+    "disease_name_en": "Tomato Bacterial Spot",
+    "disease_name_ur": "Tamatar ka Bacterial Spot",
+    "symptoms_en": [
+      "Small dark, water-soaked spots on leaves",
+      "Rough scabby spots on fruit in advanced cases"
+    ],
+    "severity_default": "Moderate",
+    "steps_en": [
+      "Avoid working in the field when plants are wet, to limit spread.",
+      "Remove badly infected leaves and keep tools clean.",
+      "Use drip or base watering instead of overhead watering.",
+      "Ask an officer about a suitable registered bactericide and use clean seed or seedlings."
+    ],
+    "steps_ur": [
+      "Jab paudhe geelay hon to khet mein kaam na karein, is se bimari kam phailti hai.",
+      "Bohat bimar patte nikaal dein aur auzaar saaf rakhein.",
+      "Upar se pani dene ke bajaye drip ya jar mein pani dein.",
+      "Officer se munasib registered bactericide ke bare mein poochein aur saaf beej ya paneeri istemal karein."
+    ],
+    "spray_advice_en": "Do not spray until the condition is confirmed and a local agriculture officer advises treatment. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Masla confirm hone aur agriculture officer ke mashwaray tak spray na karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,500-6,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Patton par chotay siyah dhabbe",
+      "Phal par bhi dhabbe ho saktay hain"
+    ],
+    "prevention_en": [
+      "Keep foliage dry where practical by watering at the base.",
+      "Use healthy transplants and rotate with non-host crops."
+    ],
+    "prevention_ur": [
+      "Mumkin ho to jar ke paas pani dein aur patte khushk rakhein.",
+      "Sehatmand pauday lagayein aur doosri munasib faslon se rotation karein."
+    ],
+    "source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper",
+    "spray_eligible": false
+  },
+  "tomato_leaf_mold": {
+    "disease_name_en": "Tomato Leaf Mold",
+    "disease_name_ur": "Tamatar ka Leaf Mold",
+    "symptoms_en": [
+      "Pale green or yellow spots on the upper leaf surface",
+      "Olive-green to grey mold on the underside of leaves"
+    ],
+    "severity_default": "Mild",
+    "steps_en": [
+      "Improve ventilation and reduce humidity around plants.",
+      "Remove infected leaves and avoid crowding plants.",
+      "Water at the base in the morning so leaves dry quickly.",
+      "If it keeps spreading, ask an officer about a suitable registered fungicide."
+    ],
+    "steps_ur": [
+      "Hawa ka guzar behtar karein aur paudhon ke aas paas nami kam rakhein.",
+      "Bimar patte nikaal dein aur paudhon ko ghana na lagayein.",
+      "Subah ke waqt jar mein pani dein taake patte jaldi sookh jayein.",
+      "Agar phailta rahe to officer se munasib registered fungicide ke bare mein poochein."
+    ],
+    "spray_advice_en": "If spraying is needed, spray in the cool morning or evening hours. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Agar spray ki zaroorat ho to thandi subah ya shaam mein karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Estimated PKR 2,500-6,000 per acre (varies by product and market)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [
+      "Upar halkay peelay dhabbe",
+      "Neechay zaitooni bhoori teh"
+    ],
+    "prevention_en": [
+      "Improve airflow and reduce sustained high humidity.",
+      "Avoid prolonged leaf wetness."
+    ],
+    "prevention_ur": [
+      "Hawa ki amad-o-raft behtar aur zyada nami kam karein.",
+      "Patton ko dair tak geela na rehne dein."
+    ],
+    "source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+    "spray_eligible": true
+  },
+  "tomato_healthy": {
+    "disease_name_en": "Healthy Tomato Leaf",
+    "disease_name_ur": "Sehatmand Tamatar ka Patta",
+    "symptoms_en": [
+      "No visible disease symptoms"
+    ],
+    "severity_default": "None",
+    "steps_en": [
+      "Keep scouting plants every few days, especially after rain or humid weather.",
+      "Water at the base of plants and avoid wetting the leaves.",
+      "Stake plants and remove dead leaves to keep good air flow."
+    ],
+    "steps_ur": [
+      "Har chand din baad paudhon ka muaina karte rahein, khaas tor par barish ya nami ke baad.",
+      "Paudhe ki jar mein pani dein aur patton ko geela karne se bachein.",
+      "Paudhon ko sahara dein aur murda patte nikaal dein taake hawa ka guzar rahe."
+    ],
+    "spray_advice_en": "No spray recommended.",
+    "spray_advice_ur": "Spray ki zaroorat nahi.",
+    "cost_range_pkr": "PKR 0 (no spray needed)",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [],
+    "prevention_en": [
+      "Keep foliage dry where practical by watering at the base.",
+      "Use healthy transplants and rotate with non-host crops."
+    ],
+    "prevention_ur": [
+      "Mumkin ho to jar ke paas pani dein aur patte khushk rakhein.",
+      "Sehatmand pauday lagayein aur doosri munasib faslon se rotation karein."
+    ],
+    "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden",
+    "spray_eligible": false
+  },
+  "unknown_disease": {
+    "disease_name_en": "Unrecognized Problem",
+    "disease_name_ur": "Na-maloom Masla",
+    "symptoms_en": [
+      "Symptoms could not be matched to a known disease"
+    ],
+    "severity_default": "Unknown",
+    "steps_en": [
+      "Take a clearer, close-up photo of one affected leaf in daylight.",
+      "Show the affected plants to a local agriculture officer or extension worker.",
+      "Do not spray anything until the problem is confirmed."
+    ],
+    "steps_ur": [
+      "Din ki roshni mein ek mutasir patte ki saaf, qareeb se tasveer lein.",
+      "Mutasir paudhe mukami agriculture officer ya extension worker ko dikhayein.",
+      "Masla confirm hone tak koi spray na karein."
+    ],
+    "spray_advice_en": "No spray recommended until the problem is confirmed. Follow the product label and confirm with a local agriculture officer.",
+    "spray_advice_ur": "Masla confirm hone tak spray na karein. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "cost_range_pkr": "Cost cannot be estimated until the problem is confirmed",
+    "disclaimer_en": "AI-assisted guidance only, not a lab diagnosis. Follow the product label and confirm with a local agriculture officer.",
+    "disclaimer_ur": "Yeh sirf AI ki madad se di gayi rehnumai hai, lab tashkhees nahi. Product label par amal karein aur mukami agriculture officer se tasdeeq karein.",
+    "symptoms_ur": [],
+    "prevention_en": [],
+    "prevention_ur": [],
+    "source_url": "",
+    "spray_eligible": false
+  }
+}
